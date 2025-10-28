@@ -1,0 +1,6 @@
+/* tiny helpers for fade-in */
+.fadeInUp { animation: fadeInUp .7s ease both; }
+@keyframes fadeInUp {
+  from { transform: translateY(10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

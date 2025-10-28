@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Nikita Shankar Yadav — Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Nikita Shankar Yadav — Full Stack & Django developer" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/card.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Modernizr -->
+  <script src="js/modernizr-2.6.2.min.js"></script>
+</head>
+
+<body>
+  <canvas id="canvas"></canvas>
+
+  <div class="site-wrap">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="profile">
+        <div class="avatar" style="background-image:url('images/photo.jpg')"></div>
+        <h1 class="name">Nikita Shankar Yadav</h1>
+        <p class="role">Computer Engineer · Full-Stack & Django Developer</p>
+      </div>
+
+      <nav class="nav">
+        <a href="#about" class="nav-link active">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="contacts">
+        <a class="contact-item" href="mailto:nikitasy08@gmail.com"><i class="fa fa-envelope"></i> nikitasy08@gmail.com</a>
+        <a class="contact-item" href="tel:+919970542900"><i class="fa fa-phone"></i> +91 99705 42900</a>
+        <div class="contact-item"><i class="fa fa-map-marker"></i> Satara, Maharashtra</div>
+      </div>
+
+      <div class="socials">
+        <a href="https://github.com/NikitaYadav08" target="_blank"><img src="images/github-logo.png" class="social-img" alt="GitHub"></a>
+        <a href="https://www.linkedin.com/in/nikita-yadav-311a19233/" target="_blank"><img src="images/logo.png" class="social-img" alt="LinkedIn"></a>
+      </div>
+
+      <div class="download-cv">
+        <a href="NY_Resume.pdf" class="btn-cv" download>Download Resume (PDF)</a>
+      </div>
+
+      <div class="theme-note">© 2025 Nikita Shankar Yadav — Feel free to reuse this template</div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <header class="main-header">
+        <button id="menuToggle" class="menu-toggle"><i class="fa fa-bars"></i></button>
+        <div class="header-title">
+          <h2>Hi — I'm <span class="accent">Nikita</span></h2>
+          <p class="lead">Energetic Computer Engineering graduate building full-stack web apps with Django & Python. Passionate about solving problems and creating real-world impact.</p>
+        </div>
+      </header>
+
+      <!-- About -->
+      <section id="about" class="section card animate__animated animate__fadeInUp">
+        <h3>About</h3>
+        <p>
+          I’m a Computer Engineering graduate (CGPA: 8.94) with hands-on experience in Full Stack Web Development using Django and Python.
+          Strong in Data Structures, Algorithms, Database Management, and Cloud fundamentals.
+          I love turning complex problems into user-friendly solutions.
+        </p>
+
+        <div class="quick-stats">
+          <div><strong>Location</strong><span>Satara, Maharashtra</span></div>
+          <div><strong>Email</strong><span>nikitasy08@gmail.com</span></div>
+          <div><strong>Phone</strong><span>+91 99705 42900</span></div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section card animate__animated animate__fadeInUp">
+        <h3>Skills</h3>
+        <div class="skills-grid">
+          <div class="skill"><h4>Languages</h4><p>C, C++, Python, Java (basics)</p></div>
+          <div class="skill"><h4>Frontend</h4><p>HTML, CSS, JavaScript, Bootstrap</p></div>
+          <div class="skill"><h4>Backend</h4><p>Django, REST</p></div>
+          <div class="skill"><h4>Databases</h4><p>MySQL, MongoDB, SQL</p></div>
+          <div class="skill"><h4>Cloud</h4><p>AWS (EC2, S3, Beanstalk basics)</p></div>
+          <div class="skill"><h4>Tools</h4><p>VS Code, GitHub, Google Colab</p></div>
+        </div>
+
+        <div class="skill-bars">
+          <div class="bar"><label>Core CS Concepts</label><div class="progress"><span style="width:80%"></span></div></div>
+          <div class="bar"><label>Frontend</label><div class="progress"><span style="width:70%"></span></div></div>
+          <div class="bar"><label>Django & Backend</label><div class="progress"><span style="width:65%"></span></div></div>
+          <div class="bar"><label>Databases</label><div class="progress"><span style="width:60%"></span></div></div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section card animate__animated animate__fadeInUp">
+        <h3>Projects</h3>
+        <div class="project-list">
+          <article class="project">
+            <div class="project-header">
+              <h4>Chest-Related Disease Identifier</h4>
+              <span class="proj-date">Jan 2025 — Jun 2025</span>
+            </div>
+            <p>Multi-disease chest X-ray detection using CNNs. Implemented data preprocessing, model training, and a Flask web interface for predictions.</p>
+            <div class="proj-links">
+              <a href="https://github.com/NikitaYadav08/Chest-Related-disese-using-DL" target="_blank"><i class="fa fa-github"></i> Code</a>
+              <a href="https://drive.google.com/file/d/1yKv0IpIwS-Ix-bv2B-mA1GwIuBQJVmes/view?usp=drivesdk" target="_blank"><i class="fa fa-file"></i> Report</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-header">
+              <h4>Resume Maker (Django)</h4>
+              <span class="proj-date">Jun 2024 — Jul 2024</span>
+            </div>
+            <p>Resume builder web app with multiple templates and PDF export using Django. Built for quick, customizable resume creation.</p>
+            <div class="proj-links">
+              <a href="https://github.com/NikitaYadav08/Resume-maker" target="_blank"><i class="fa fa-github"></i> Code</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-header">
+              <h4>Auth Dashboard (Full Stack)</h4>
+              <span class="proj-date">May 2025 — Jun 2025</span>
+            </div>
+            <p>Secure login/signup web app with email verification and role-based dashboards using Django & Bootstrap.</p>
+            <div class="proj-links">
+              <a href="https://github.com/NikitaYadav08/auth_dashboard_full" target="_blank"><i class="fa fa-github"></i> Code</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section card animate__animated animate__fadeInUp">
+        <h3>Experience</h3>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <h4>Python Developer Intern — Shana Coder</h4>
+            <span class="small">May 2024 — Nov 2024</span>
+            <p>
+              Engaged in the design and implementation of web applications using Python and SQL, contributing to the development of user-friendly interfaces.<br>
+              Collaborated with team members to define project specifications and deliver features enhancing overall project outcomes.<br>
+              Conducted thorough testing and debugging to ensure functionality and reliability.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <h4>Full Stack Developer Intern — OASIS INFOBYTE</h4>
+            <span class="small">Apr 2023 — May 2024</span>
+            <p>
+              Worked on full-stack web development projects using Django, HTML, CSS, and JavaScript.<br>
+              Built responsive front-end interfaces and integrated REST APIs to connect backend logic.<br>
+              Focused on writing clean, maintainable code and improving user experience.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <h4>Full Stack Intern — Shanker Foundation Trust</h4>
+            <span class="small">Dec 2023 — Jan 2024</span>
+            <p>
+              Conducted technical training sessions for students; taught PHP basics and hands-on projects.<br>
+              Created structured learning material and guided teams through mini-projects.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <h4>Inter-College Hackathon Organizer</h4>
+            <span class="small">Sept 2024</span>
+            <p>
+              Successfully organized a 24-hour hackathon involving multiple colleges, fostering innovation and collaboration among participants.<br>
+              Developed judging criteria and coordinated a panel of judges for transparent evaluation.<br>
+              Collected participant feedback post-event to improve future hackathons.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section card animate__animated animate__fadeInUp">
+        <h3>Education</h3>
+        <ul class="edu-list">
+          <li><h4>B.E. — Computer Engineering (2025)</h4><p>Genba Sopanrao Moze College of Engineering — CGPA: 8.94</p></li>
+          <li><h4>Diploma — Computer Science & Engineering (2022)</h4><p>Rajgad Dnyanpeeth Technical Campus — 87.60%</p></li>
+          <li><h4>SSC (2019)</h4><p>Dnyansamwardhini Madhyamik Vidyalaya Shirwal — 86.20%</p></li>
+        </ul>
+
+        <div class="achievements">
+          <h4>Achievements</h4>
+          <ul>
+            <li>Official copyright for “Chest Related Disease Prediction” (2025)</li>
+            <li>Organized college hackathon with 200+ participants</li>
+            <li>Consistently high academic performance and active extracurriculars</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section card animate__animated animate__fadeInUp">
+        <h3>Contact</h3>
+        <p>Interested in collaborating? Email me at <a href="mailto:nikitasy08@gmail.com">nikitasy08@gmail.com</a> or call <strong>+91 99705 42900</strong>.</p>
+
+        <form id="contactForm" class="contact-form" onsubmit="return false;">
+          <div class="form-row">
+            <input type="text" id="name" placeholder="Your name" required>
+            <input type="email" id="email" placeholder="Your email" required>
+          </div>
+          <textarea id="message" rows="5" placeholder="Message..." required></textarea>
+          <div class="form-actions">
+            <button id="sendBtn" class="btn">Send message</button>
+            <span id="formMsg" class="form-msg"></span>
+          </div>
+        </form>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div>Made with ❤️ — Nikita Shankar Yadav</div>
+        <div class="footer-links">
+          <a href="https://github.com/NikitaYadav08" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/nikita-yadav-311a19233/" target="_blank">LinkedIn</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- JS -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/canvas.js"></script>
+</body>
+</html>

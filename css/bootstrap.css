@@ -1,0 +1,7 @@
+/* Minimal layout helpers used by the template (not full Bootstrap) */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.row { display:flex; flex-wrap:wrap; margin:0 -8px; }
+.col { padding:0 8px; box-sizing:border-box; }
+.text-center { text-align:center; }
+.btn { display:inline-block; padding:8px 14px; border-radius:6px; text-decoration:none; cursor:pointer; }
+.hidden { display:none !important; }
